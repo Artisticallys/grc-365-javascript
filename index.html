@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+	<title>Alice in Wonderland</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Lora', serif;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: black;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 50px;
+            background: lightblue;
+            border: 2px solid goldenrod;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 58px;
+            margin-bottom: 5px;
+			<link href="https://fonts.googleapis.com/css2?
+			family=Lora:ital,wght@0,400..700;1,400..700&
+			family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        }
+
+        .line {
+            width: 100px;
+            margin: 30px auto;
+        }
+
+        .story {
+            font-family: 'Lora', serif;
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        .story p:first-child::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 65px;
+            float: left;
+            line-height: 1;
+            padding-right: 8px;
+            color: goldenrod;
+        }
+
+        .image {
+            width: 100%;
+            margin: 25px 0;
+            border: 3px solid goldenrod;
+        }
+		
+        @media only screen and (max-width: 600px) {
+            .container {
+                margin: 15px;
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+		} #alice {
+			width: 150px;
+			position: relative;
+			left: 0;
+			animation-name: letsgo;
+			animation-duration: 3s;
+			animation-fill-mode: forwards;
+			animation-timing-function: ease-in;
+			animation-play-state: paused;
+		} @keyframes letsgo {
+			0% {top: 0;}
+			100% {top: 4200px;}
+		} button {
+			width: 100px;
+			height: 40px;
+			font-family: 'Lora', serif;
+			background: goldenrod;
+			border-radius: 6px;
+			display: block;
+			margin: auto;
+		}
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Alice in Wonderland</h1>
+
+        <img class="image"
+             src="castle.jpg">
+
+        <section class="story">
+
+            <p>
+                One sunny afternoon, Alice was sitting beside her sister
+                when she noticed a peculiar white rabbit rushing past.
+                Curious, she followed him down a rabbit hole and found
+                herself falling into a strange and wonderful world.
+                Everything around her seemed unusual, from the talking
+                animals to the mysterious doors and endless corridors.
+            </p>
+
+            <p>
+                As Alice wandered through this unfamiliar place, she
+                discovered that nothing followed the ordinary rules.
+                She met strange characters, encountered unexpected
+                challenges, and began to question everything she knew.
+                Her adventure became a journey of curiosity, imagination,
+                and discovery.
+            </p>
+			<h1>PRINT ME!</h1>
+			<button onClick="window.print()">Print Page</button>
+			
+        </section>
+
+    </main>
+
+</body>
+</html>
